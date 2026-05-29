@@ -1,0 +1,10 @@
+chainlit
+langgraph
+langchain-groq
+duckduckgo-search
+langchain-community
+chromadb
+sentence-transformers
+langchain-huggingface
+pypdf
+python-dotenv
